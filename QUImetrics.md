@@ -19,11 +19,11 @@ https://python.org.br/
 
 ************ DADOS DE IRIS (Iris Data)**********************
 
-Dados brutos (raw data):
+Dados brutos (raw data online):
 https://gist.githubusercontent.com/curran/a08a1080b88344b0c8a7/raw/0e7a9b0a5d22642a06d3d5b9bcbad9890c8ee534/iris.csv
 
 
-Link de download (dados cvs online): https://www.kaggle.com/arshid/iris-flower-dataset/download
+Link de download (dados cvs): https://www.kaggle.com/arshid/iris-flower-dataset/download
 
 Referências: https://www.kaggle.com/arshid/iris-flower-dataset
 https://gist.github.com/curran/a08a1080b88344b0c8a7
